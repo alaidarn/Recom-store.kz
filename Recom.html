@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Recom Store | Камера мен бейне жабдықтар дүкені</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Recom-styles.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="#" class="logo">recom.<span>store</span></a>
+        <div class="menu-icon" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Басты бет</a>
+            <a href="#catalog">Каталог</a>
+            <a href="#blog">Блог</a>
+            <a href="#reviews">Пікірлер</a>
+            <a href="#contact">Байланыс</a>
+            <a href="#" class="btn btn-outline" style="padding: 8px 20px;">🛒 Себет</a>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>Кәсіби камералар<br>және бейне жабдықтар</h1>
+                    <p>Sony, Canon, DJI, Fujifilm — тек түпнұсқа өнімдер. Kaspi бойынша бөліп төлеу, 1 күнде жеткізу</p>
+                    <div class="hero-buttons">
+                        <a href="#catalog" class="btn btn-primary">📷 Каталогты көру</a>
+                        <a href="https://wa.me/77071234567" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp арқылы жазу</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://placehold.co/600x400/e8f2ff/0071e3?text=Sony+Canon+DJI" alt="Камералар">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits">
+        <div class="container">
+            <h2 style="text-align: center;">Неліктен recom.store?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🚚</div>
+                    <h3>Жылдам жеткізу</h3>
+                    <p>1-2 күн ішінде Қазақстан бойынша жеткізу</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💳</div>
+                    <h3>Kaspi бөліп төлеу</h3>
+                    <p>0% - 3,6,12 айға бөліп төлеу мүмкіндігі</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">✅</div>
+                    <h3>Түпнұсқа өнімдер</h3>
+                    <p>Ресми дистрибьюторлардан кепілдемемен</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔧</div>
+                    <h3>1 жыл кепілдік</h3>
+                    <p>Сервистік қолдау және кепілдік қызмет</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products / Catalog -->
+    <section id="catalog" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Танымал өнімдер</h2>
+                <a href="#" class="btn btn-outline">Барлығын көру →</a>
+            </div>
+            <div class="product-grid" id="productGrid"></div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 48px;">Өнім демосы</h2>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-thumb" onclick="playVideo(this)">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <div class="video-info">
+                        <h3>Sony A7 IV - толық шолу</h3>
+                        <p>4K 60fps, жаңа автофокус жүйесі</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumb" onclick="playVideo(this)">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <div class="video-info">
+                        <h3>DJI RS 3 Pro - тұрақтандыру</h3>
+                        <p>Кәсіби гимбалды орнату</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumb" onclick="playVideo(this)">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <div class="video-info">
+                        <h3>Canon R6 Mark II - портрет түсірілімі</h3>
+                        <p>Жарықтағы үздік өнімділік</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 style="text-align: center;">Клиенттердің пікірлері</h2>
+            <div class="review-grid" id="reviewGrid"></div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2>Блог және кеңестер</h2>
+                <a href="#" class="btn btn-outline">Барлық мақалалар →</a>
+            </div>
+            <div class="blog-grid" id="blogGrid"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Байланыс ақпараты</h3>
+                    <p style="margin: 20px 0;"><i class="fas fa-phone"></i> +7 (707) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@recom.store</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Алматы, Достық 85</p>
+                    
+                    <div class="whatsapp-large">
+                        <i class="fab fa-whatsapp" style="font-size: 32px;"></i>
+                        <h3 style="margin: 12px 0;">WhatsApp арқылы сұрақ қойыңыз</h3>
+                        <p>Жауап 5 минут ішінде</p>
+                        <a href="https://wa.me/77071234567" class="btn" style="background: white; color: #25D366; margin-top: 16px;">Жазу <i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="instagram-feed">
+                    <i class="fab fa-instagram" style="font-size: 48px; color: #E4405F;"></i>
+                    <h3>@recom.store_kz</h3>
+                    <p>Instagram-да бізге жазылыңыз</p>
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 24px;">
+                        <div style="background: #ddd; height: 100px; border-radius: 12px;"></div>
+                        <div style="background: #ddd; height: 100px; border-radius: 12px;"></div>
+                        <div style="background: #ddd; height: 100px; border-radius: 12px;"></div>
+                    </div>
+                    <a href="https://www.instagram.com/recom.store?igsh=MXZ2bnMxdDJrenh1bw==" class="btn btn-outline" style="margin-top: 20px;">Instagram-да қарау</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <div style="background: var(--bg-gray); padding: 40px 0;">
+        <div class="container">
+            <div style="display: flex; justify-content: center; gap: 32px; flex-wrap: wrap;">
+                <span><i class="fas fa-shield-alt"></i> Түпнұсқа өнімдер</span>
+                <span><i class="fas fa-wrench"></i> 1 жыл кепілдік</span>
+                <span><i class="fas fa-credit-card"></i> Kaspi бөліп төлеу</span>
+                <span><i class="fas fa-truck"></i> Жеткізу қызметі</span>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px;">
+            <div>
+                <h3>recom.store</h3>
+                <p>Камералар мен бейне жабдықтардың ресми дистрибьюторы</p>
+            </div>
+            <div>
+                <h4>Каталог</h4>
+                <p>Камералар</p>
+                <p>Объективтер</p>
+                <p>Видео жабдықтар</p>
+                <p>Аксессуарлар</p>
+            </div>
+            <div>
+                <h4>Қолдау</h4>
+                <p>Жеткізу шарттары</p>
+                <p>Қайтару саясаты</p>
+                <p>Кепілдік</p>
+            </div>
+            <div>
+                <h4>Бізбен байланыс</h4>
+                <p><i class="fab fa-whatsapp"></i> WhatsApp</p>
+                <p><i class="fab fa-instagram"></i> Instagram</p>
+                <p><i class="fab fa-telegram"></i> Telegram</p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 48px; padding-top: 24px; border-top: 1px solid #333;">
+            <p>© 2025 recom.store - Казақстандағы камералар дүкені</p>
+        </div>
+    </div>
+</footer>
+
+<script src="Recom-script.js"></script>
+</body>
+</html>
